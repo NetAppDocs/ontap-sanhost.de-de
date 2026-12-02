@@ -28,11 +28,6 @@ Die für die Hostkonfiguration mit NVMe over Fabrics (NVMe-oF) unterstützten Fu
 | 9.16.1 oder später 
 
 
-| Ab Oracle Linux 9.6 unterstützt nvme die "queue-depth"-I/O-Richtlinie und ist standardmäßig aktiviert.  a| 
-9.6 oder später
-| 9.10.1 oder später 
-
-
 | Eine sichere In-Band-Authentifizierung wird über NVMe/TCP zwischen einem Oracle Linux-Host und einem ONTAP Controller unterstützt.  a| 
 9.4 oder später
 | 9.12.1 oder später 
